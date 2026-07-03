@@ -1,0 +1,25 @@
+# Archives
+*.zip
+*.tar.gz
+*.7z
+
+# Compiled output
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build directories
+build/
+Debug/
+Release/
